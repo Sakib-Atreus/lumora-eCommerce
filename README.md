@@ -1,4 +1,4 @@
-# Lumora – Full Stack eCommerce Platform
+# Lumora – eCommerce Platform
 
 A full-featured, modern **eCommerce platform** built with a **Next.js 15 + React 19** frontend and a **Node.js/Express + TypeScript + MongoDB** backend. Lumora is designed with scalability, performance, and real-world business needs in mind, featuring advanced admin analytics, secure authentication, payment processing, and a smooth customer experience.
 
